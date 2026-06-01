@@ -4,7 +4,10 @@ import { PHONE_NUMBER, PHONE_DISPLAY, INSTAGRAM, INSTAGRAM_URL, ADDRESS, whatsap
 
 export default function Footer() {
   const { t, locale } = useLang();
-  const waMsg = locale === 'tr' ? 'Merhaba, VIP transfer hizmeti hakkında bilgi almak istiyorum.' :
+  const waMsg =
+    locale === 'tr' ? 'Merhaba, VIP transfer hizmeti hakkında bilgi almak istiyorum.' :
+    locale === 'ru' ? 'Здравствуйте, я хотел бы получить информацию о вашем VIP-трансфере.' :
+    locale === 'de' ? 'Hallo, ich möchte Informationen über Ihren VIP-Transferservice erhalten.' :
     'Hello, I would like to get information about your VIP transfer service.';
 
   return (

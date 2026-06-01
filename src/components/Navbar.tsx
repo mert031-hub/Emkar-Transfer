@@ -22,6 +22,11 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [menuOpen]);
+
   const navLinks = [
     { href: '#hero', label: t.nav.home },
     { href: '#rotalar', label: t.nav.routes },
@@ -84,7 +89,7 @@ export default function Navbar() {
 
           {/* Mobile: Phone + Hamburger */}
           <div className="flex lg:hidden items-center gap-2">
-            <a href={`tel:+${PHONE_NUMBER}`} className="bg-slate-700 text-white p-2 rounded-full">
+            <a href={`tel:+${PHONE_NUMBER}`} aria-label="Telefon ara" className="bg-slate-700 text-white p-2 rounded-full">
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
             </a>
             <button onClick={() => setMenuOpen(!menuOpen)} className="text-white p-2" aria-label="Menu">
@@ -98,7 +103,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile Menu */}
-        <div className={`lg:hidden transition-all duration-300 overflow-hidden ${menuOpen ? 'max-h-screen opacity-100' : 'max-h-0 opacity-0'}`}>
+        <div className={`lg:hidden transition-all duration-300 overflow-hidden ${menuOpen ? 'max-h-screen opacity-100 pointer-events-auto' : 'max-h-0 opacity-0 pointer-events-none'}`}>
           <div className="bg-slate-900/98 backdrop-blur-sm border-t border-slate-700 py-4 pb-6">
             <nav className="flex flex-col gap-1 mb-4">
               {navLinks.map(link => (

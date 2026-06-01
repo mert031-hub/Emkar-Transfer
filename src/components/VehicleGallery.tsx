@@ -16,14 +16,15 @@ export default function VehicleGallery() {
 
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
           {GALLERY_IMAGES.map((img, i) => (
-            <div key={i} className={`relative overflow-hidden rounded-2xl ${i === 0 ? 'col-span-2 md:col-span-1 row-span-2' : ''}`}>
-              <div className={`${i === 0 ? 'h-64 md:h-full md:min-h-[420px]' : 'h-48 md:h-56'}`}>
+            <div key={i} className="relative overflow-hidden rounded-2xl group">
+              <div className="h-44 sm:h-52 md:h-56">
                 <img
                   src={img.src}
                   alt={img.alt}
-                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/50 to-transparent opacity-0 hover:opacity-100 transition-opacity" />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
             </div>
           ))}
