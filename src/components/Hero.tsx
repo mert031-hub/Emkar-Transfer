@@ -14,7 +14,7 @@ export default function Hero() {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/Siyaharac.jpg"
+          src="/images/kaleici.jpg"
           alt="Emkar VIP Transfer"
           className="w-full h-full object-cover"
         />

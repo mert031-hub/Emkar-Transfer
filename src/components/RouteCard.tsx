@@ -3,18 +3,18 @@ import { useLang } from '@/context/LangContext';
 import { whatsappLink } from '@/lib/constants';
 
 const routeImages: Record<string, string> = {
-  'kundu-lara': '/images/620339179_18092568631792359_5339269615929226497_n.jpg',
-  'belek': '/images/625108474_18105993073682379_5065587541971134936_n.jpg',
-  'side': '/images/630441141_18387658792150145_4007293528815987732_n.jpg',
-  'okurcalar': '/images/Siyaharac.jpg',
-  'avsallar-konakli': '/images/EMKAR VIP TRANSFER (1).jpg',
-  'alanya': '/images/Emkar vip TRANSFER.jpg',
-  'oba-tosmur-kestel': '/images/620339179_18092568631792359_5339269615929226497_n.jpg',
-  'mahmutlar-kargicak': '/images/625108474_18105993073682379_5065587541971134936_n.jpg',
-  'kemer-goynuk': '/images/630441141_18387658792150145_4007293528815987732_n.jpg',
-  'tekirova-ovacik-kiris-camyuva': '/images/Siyaharac.jpg',
-  'adrasan': '/images/EMKAR VIP TRANSFER (1).jpg',
-  'kumluca': '/images/Emkar vip TRANSFER.jpg',
+  'kundu-lara': '/images/kundulara.webp',
+  'belek': '/images/belek.jpg',
+  'side': '/images/side.jpg',
+  'okurcalar': '/images/okurcalar.webp',
+  'avsallar-konakli': '/images/avsallar.webp',
+  'alanya': '/images/kaleici.jpg',
+  'oba-tosmur-kestel': '/images/oba-tosmur.jpg',
+  'mahmutlar-kargicak': '/images/mahmutlar.jpg',
+  'kemer-goynuk': '/images/kemer-göynük.jpg',
+  'tekirova-ovacik-kiris-camyuva': '/images/tekirova.jpg',
+  'adrasan': '/images/adrasan.jpg',
+  'kumluca': '/images/kumluca.jpg',
 };
 
 interface RouteCardProps {

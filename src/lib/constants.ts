@@ -26,7 +26,7 @@ export const ROUTES = [
 
 export const GALLERY_IMAGES = [
   { src: '/images/Siyaharac.jpg', alt: 'Emkar VIP Transfer Aracı' },
-  { src: '/images/EMKAR VIP TRANSFER (1).jpg', alt: 'Emkar VIP Transfer' },
+  { src: '/images/625108474_18105993073682379_5065587541971134936_n.jpg', alt: 'Emkar VIP Transfer' },
   { src: '/images/Emkar vip TRANSFER.jpg', alt: 'Emkar VIP Transfer Hizmeti' },
   { src: '/images/Aracici1.jpg', alt: 'Araç İç Görünüm' },
   { src: '/images/araici2.jpg', alt: 'Araç İç Görünüm 2' },
